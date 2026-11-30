@@ -1,7 +1,8 @@
 {
   "package-id" : "ch.fhir.ig.ch-term",
-  "version" : "3.4.0",
-  "path" : "http://fhir.ch/ig/ch-term/3.4.0",
+  "version" : "3.5.0",
+  "path" : "http://fhir.ch/ig/ch-term/3.5.0",
+  "ci-build" : "https://build.fhir.org/ig/hl7ch/ch-term",
   "mode" : "milestone",
   "status" : "trial-use",
   "sequence" : "STU",

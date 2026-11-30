@@ -32,3 +32,7 @@ None of the codings provided are in the value set 'IdentifierType' (http://hl7.o
 # Known IG Publisher issue (https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Publisher.20v2.2E0.2E24.20-.20error.20in.20local.20build/with/547712458)
 The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
 No definition could be found for URL value 'http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters'
+
+# The base template sets the IG parameter path-image-source, which the tools IG 1.3.0 does not define yet; to be ignored until a newer tools IG is released, see https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20publisher.203.2E0.2E7.3A.20new.20build.20error/with/644056903
+The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet'%
