@@ -9,6 +9,7 @@ All significant changes to this FHIR implementation guide are documented on this
 * [#187](https://github.com/hl7ch/ch-term/issues/187): Fix CH VACD build errors
 * [#188](https://github.com/hl7ch/ch-term/issues/188): Problems local-template with publisher >=3.0.0
 * [#191](https://github.com/hl7ch/ch-term/issues/191): Split up ConceptMap List
+* [#193](https://github.com/hl7ch/ch-term/issues/193): Update Swissmedic Oktober-December 2026
 * [#196](https://github.com/hl7ch/ch-term/issues/196): CH VACD Recommendation Categories for Immunizations - Remove Code
 * [#202](https://github.com/hl7ch/ch-term/issues/202): BFS country codes: new ValueSets bfs-state-codes (all states, including those not recognised by Switzerland, e.g. Taiwan) and bfs-territory-codes (e.g. Hong Kong). The existing bfs-country-codes now contains both
 * [#204](https://github.com/hl7ch/ch-term/issues/204): Duplicate titles for CodeSystem and ValueSet pairs
