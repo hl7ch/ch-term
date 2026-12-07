@@ -638,7 +638,7 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #70205
 * group.element[=].display = "Spikevax LP.8.1"
-* group.element[=].target.code = #VAC1500
+* group.element[=].target.code = #VAC1501
 * group.element[=].target.display = "Spikevax LP.8.1"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #70400

@@ -958,8 +958,8 @@ Usage: #definition
 * group.element[=].target.code = #686
 * group.element[=].target.display = "Td-Virelon"
 * group.element[=].target.equivalence = #equal
-* group.element[+].code = #VAC1500
-* group.element[=].display = "COMIRNATY LP.8.1 50 µg"
+* group.element[+].code = #VAC1501
+* group.element[=].display = "SPIKEVAX LP.8.1 25 µg"
 * group.element[=].target.code = #70205
 * group.element[=].target.display = "Spikevax LP.8.1"
 * group.element[=].target.equivalence = #equal
