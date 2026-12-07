@@ -7,11 +7,11 @@ title: CH Term (R4)
 description: Implementation Guide for Swiss Terminology
 status: active
 experimental: false
-date: 2026-06-11
-version: 3.5.0-ci-build
+date: 2026-12-15
+version: 3.5.0
 fhirVersion: 4.0.1
 copyrightYear: 2019+
-releaselabel: ci-build # ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+releaseLabel: trial-use # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 language: en
 publisher:
   name: HL7 Switzerland
@@ -27,10 +27,10 @@ copyright: CC0-1.0
 jurisdiction: urn:iso:std:iso:3166#CH
 
 dependencies:
-  ihe.formatcode.fhir: 1.4.0
+  ihe.formatcode.fhir: 1.6.0
   hl7.terminology.r4:
     uri: http://terminology.hl7.org/ImplementationGuide/hl7.terminology
-    version: 7.4.0
+    version: 7.5.0
   
 pages:
   index.md:

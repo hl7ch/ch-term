@@ -1,14 +1,18 @@
 
 All significant changes to this FHIR implementation guide are documented on this page.  
 
-### v3.5.0 (2026-12-xx)
-* [#176](https://github.com/hl7ch/ch-term/issues/167): Update Swissmedic June-December 2026
+### v3.5.0 (2026-12-15)
+* [#146](https://github.com/hl7ch/ch-term/issues/146): Invalid code in the formatCode, update ihe.formatcode.fhir#1.6.0 and hl7.terminology.r4#7.5.0
+* [#176](https://github.com/hl7ch/ch-term/issues/176): Update Swissmedic June-December 2026
 * [#179](https://github.com/hl7ch/ch-term/issues/179): Missing Vaxigrip
 * [#184](https://github.com/hl7ch/ch-term/issues/184): Typo in FR translation of CodeSystem: Swiss Medic Authorized Vaccines Codesystem
 * [#187](https://github.com/hl7ch/ch-term/issues/187): Fix CH VACD build errors
 * [#188](https://github.com/hl7ch/ch-term/issues/188): Problems local-template with publisher >=3.0.0
-* [#193](https://github.com/hl7ch/ch-term/issues/193): Update Swissmedic Oktober-December 2026
+* [#191](https://github.com/hl7ch/ch-term/issues/191): Split up ConceptMap List
 * [#196](https://github.com/hl7ch/ch-term/issues/196): CH VACD Recommendation Categories for Immunizations - Remove Code
+* [#202](https://github.com/hl7ch/ch-term/issues/202): BFS country codes: new ValueSets bfs-state-codes (all states, including those not recognised by Switzerland, e.g. Taiwan) and bfs-territory-codes (e.g. Hong Kong). The existing bfs-country-codes now contains both
+* [#204](https://github.com/hl7ch/ch-term/issues/204): Duplicate titles for CodeSystem and ValueSet pairs
+* [#207](https://github.com/hl7ch/ch-term/issues/207): Fix snomedct to SM mapping issue with Celldemic #69948
 
 ### v3.4.0 (2026-06-10)
 * [#167](https://github.com/hl7ch/ch-term/issues/167): Remove designations from CH-VACD ValueSets 
