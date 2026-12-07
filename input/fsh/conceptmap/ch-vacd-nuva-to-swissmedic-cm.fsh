@@ -623,7 +623,7 @@ Usage: #definition
 * group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0833
-* group.element[=].display = "COMIRNATY 10 µg  BIONTECH-PFIZER"
+* group.element[=].display = "COMIRNATY 10 µg BIONTECH-PFIZER"
 * group.element[=].target.code = #68710-02
 * group.element[=].target.display = "Comirnaty® 10 Mikrogramm/Dosis"
 * group.element[=].target.equivalence = #equal
