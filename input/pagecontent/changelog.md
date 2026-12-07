@@ -14,6 +14,7 @@ All significant changes to this FHIR implementation guide are documented on this
 * [#202](https://github.com/hl7ch/ch-term/issues/202): BFS country codes: new ValueSets bfs-state-codes (all states, including those not recognised by Switzerland, e.g. Taiwan) and bfs-territory-codes (e.g. Hong Kong). The existing bfs-country-codes now contains both
 * [#204](https://github.com/hl7ch/ch-term/issues/204): Duplicate titles for CodeSystem and ValueSet pairs
 * [#207](https://github.com/hl7ch/ch-term/issues/207): Fix snomedct to SM mapping issue with Celldemic #69948
+* [#212](https://github.com/hl7ch/ch-term/issues/212): Update NUVA Mappings 2026
 
 ### v3.4.0 (2026-06-10)
 * [#167](https://github.com/hl7ch/ch-term/issues/167): Remove designations from CH-VACD ValueSets 
