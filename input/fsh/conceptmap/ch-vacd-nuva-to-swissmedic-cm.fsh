@@ -42,12 +42,15 @@ Usage: #definition
 * group.element[=].target.display = "Infanrix hexa"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0016
-* group.element[=].display = "INFLUVAC"
+* group.element[=].display = "INFLUVAC 0,5 mL"
 * group.element[=].target[0].code = #485
 * group.element[=].target[=].display = "Influvac"
 * group.element[=].target[=].equivalence = #equal
 * group.element[=].target[+].code = #660
 * group.element[=].target[=].display = "Influvac plus"
+* group.element[=].target[=].equivalence = #equal
+* group.element[=].target[+].code = #69992
+* group.element[=].target[=].display = "Influvac 0.5 ml"
 * group.element[=].target[=].equivalence = #equal
 * group.element[+].code = #VAC0017
 * group.element[=].display = "M-M-RVAXPRO"
@@ -55,7 +58,7 @@ Usage: #definition
 * group.element[=].target.display = "M-M-RVAXPRO"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0018
-* group.element[=].display = "MENCEVAX ACWY"
+* group.element[=].display = "MENCEVAX"
 * group.element[=].target.code = #652
 * group.element[=].target.display = "Mencevax ACWY"
 * group.element[=].target.equivalence = #equal
@@ -152,6 +155,11 @@ Usage: #definition
 * group.element[=].target.code = #688
 * group.element[=].target.display = "Varivax"
 * group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC0062
+* group.element[=].display = "VAXIGRIP"
+* group.element[=].target.code = #70051
+* group.element[=].target.display = "Vaxigrip"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0070
 * group.element[=].display = "DT BIS"
 * group.element[=].target.code = #711-01
@@ -244,12 +252,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0216
 * group.element[=].display = "ANATOXAL DI TE"
-* group.element[=].target[0].code = #600
-* group.element[=].target[=].display = "DiTe Anatoxal Erwachsene / Adultes"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #711-01
-* group.element[=].target[=].display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Kinder unter 8 Jahren"
-* group.element[=].target[=].equivalence = #equal
+* group.element[=].target.code = #600
+* group.element[=].target.display = "DiTe Anatoxal Erwachsene / Adultes"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0217
 * group.element[=].display = "DITOXIM"
 * group.element[=].target.code = #711-01
@@ -316,7 +321,7 @@ Usage: #definition
 * group.element[=].target.display = "MMR-II"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0289
-* group.element[=].display = "M-VAX PFIZER"
+* group.element[=].display = "M-VAX"
 * group.element[=].target.code = #58506
 * group.element[=].target.display = "Measles vaccine live"
 * group.element[=].target.equivalence = #equal
@@ -361,7 +366,7 @@ Usage: #definition
 * group.element[=].target.display = "Measles vaccine live"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0334
-* group.element[=].display = "PFIZER VAX-MEASLES L"
+* group.element[=].display = "PFIZER-VAX MEASLES-L"
 * group.element[=].target.code = #58506
 * group.element[=].target.display = "Measles vaccine live"
 * group.element[=].target.equivalence = #equal
@@ -372,12 +377,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0359
 * group.element[=].display = "RIMEVAX"
-* group.element[=].target[0].code = #483
-* group.element[=].target[=].display = "Rimevax"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #58506
-* group.element[=].target[=].display = "Measles vaccine live"
-* group.element[=].target[=].equivalence = #equal
+* group.element[=].target.code = #483
+* group.element[=].target.display = "Rimevax"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0369
 * group.element[=].display = "RUBEOVAX"
 * group.element[=].target.code = #58506
@@ -414,7 +416,7 @@ Usage: #definition
 * group.element[=].target.display = "Vivotif"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0454
-* group.element[=].display = "VVR CANTACUZINO"
+* group.element[=].display = "VVR"
 * group.element[=].target.code = #58506
 * group.element[=].target.display = "Measles vaccine live"
 * group.element[=].target.equivalence = #equal
@@ -435,11 +437,11 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0475
 * group.element[=].display = "FOCLIVIA"
-* group.element[=].target[0].code = #66156
-* group.element[=].target[=].display = "Foclivia (Fertigspritze)"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #66161
+* group.element[=].target[0].code = #66161
 * group.element[=].target[=].display = "Foclivia (Durchstechflasche)"
+* group.element[=].target[=].equivalence = #equal
+* group.element[=].target[+].code = #66156
+* group.element[=].target[=].display = "Foclivia (Fertigspritze)"
 * group.element[=].target[=].equivalence = #equal
 * group.element[+].code = #VAC0491
 * group.element[=].display = "TENIVAC"
@@ -468,9 +470,12 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0523
 * group.element[=].display = "GARDASIL 9"
-* group.element[=].target.code = #65387
-* group.element[=].target.display = "Gardasil 9"
-* group.element[=].target.equivalence = #equal
+* group.element[=].target[0].code = #65728
+* group.element[=].target[=].display = "Gardasil 9 (Durchstechflasche)"
+* group.element[=].target[=].equivalence = #equal
+* group.element[=].target[+].code = #65387
+* group.element[=].target[=].display = "Gardasil 9 (Fertigspritze)"
+* group.element[=].target[=].equivalence = #equal
 * group.element[+].code = #VAC0527
 * group.element[=].display = "VACCIN DIPHTERIQUE ET TETANIQUE ADSORBE"
 * group.element[=].target.code = #711-01
@@ -507,7 +512,7 @@ Usage: #definition
 * group.element[+].code = #VAC0562
 * group.element[=].display = "INFLUVAC TETRA"
 * group.element[=].target.code = #68087
-* group.element[=].target.display = "Influvac Tetra"
+* group.element[=].target.display = "Influvac Tetra 0.5 ml"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0567
 * group.element[=].display = "SHINGRIX"
@@ -535,12 +540,12 @@ Usage: #definition
 * group.element[=].target.display = "FSME-Immun CC"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0586
-* group.element[=].display = "ERVEBO"
+* group.element[=].display = "Ervebo"
 * group.element[=].target.code = #68358
 * group.element[=].target.display = "Ervebo"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0594
-* group.element[=].display = "MENQUADFI"
+* group.element[=].display = "MenQuadfi"
 * group.element[=].target.code = #68221
 * group.element[=].target.display = "MenQuadfi"
 * group.element[=].target.equivalence = #equal
@@ -551,12 +556,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0625
 * group.element[=].display = "MORATEN"
-* group.element[=].target[0].code = #533
-* group.element[=].target[=].display = "Moraten"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #58506
-* group.element[=].target[=].display = "Measles vaccine live"
-* group.element[=].target[=].equivalence = #equal
+* group.element[=].target.code = #533
+* group.element[=].target.display = "Moraten"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0627
 * group.element[=].display = "MORUMAN"
 * group.element[=].target.code = #58506
@@ -591,7 +593,7 @@ Usage: #definition
 * group.element[=].target[=].display = "Comirnaty® 30 Mikrogramm/Dosis"
 * group.element[=].target[=].equivalence = #equal
 * group.element[+].code = #VAC0666
-* group.element[=].display = "JCOVDEN (ancien nom : JANSSEN COVID-19 VACCINE)"
+* group.element[=].display = "JCOVDEN (former name: JANSSEN COVID-19 VACCINE)"
 * group.element[=].target.code = #68235
 * group.element[=].target.display = "COVID-19 Vaccine Janssen"
 * group.element[=].target.equivalence = #equal
@@ -602,12 +604,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0731
 * group.element[=].display = "DITANRIX"
-* group.element[=].target[0].code = #567
-* group.element[=].target[=].display = "Ditanrix"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #711-02
-* group.element[=].target[=].display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
-* group.element[=].target[=].equivalence = #equal
+* group.element[=].target.code = #567
+* group.element[=].target.display = "Ditanrix"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0774
 * group.element[=].display = "FSME-IMMUN 0,25 mL"
 * group.element[=].target.code = #683
@@ -619,12 +618,12 @@ Usage: #definition
 * group.element[=].target.display = "Vaxneuvance"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0793
-* group.element[=].display = "TETADIF"
+* group.element[=].display = "Diph-T, unspecified"
 * group.element[=].target.code = #711-02
 * group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0833
-* group.element[=].display = "COMIRNATY 10 µg BIONTECH-PFIZER"
+* group.element[=].display = "COMIRNATY 10 µg  BIONTECH-PFIZER"
 * group.element[=].target.code = #68710-02
 * group.element[=].target.display = "Comirnaty® 10 Mikrogramm/Dosis"
 * group.element[=].target.equivalence = #equal
@@ -639,9 +638,14 @@ Usage: #definition
 * group.element[=].target.display = "Supemtek 0.5 ml"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0900
-* group.element[=].display = "PREVENAR 20"
+* group.element[=].display = "PREVENAR 20 (previously APEXXNAR)"
 * group.element[=].target.code = #69222
 * group.element[=].target.display = "Prevenar 20"
+* group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC0926
+* group.element[=].display = "FLUCELVAX"
+* group.element[=].target.code = #70144
+* group.element[=].target.display = "Flucelvax"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0935
 * group.element[=].display = "VACCIN RABIQUE INACTIVE MERIEUX"
@@ -655,12 +659,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0962
 * group.element[=].display = "ANATOXAL DI TE N ADULT"
-* group.element[=].target[0].code = #690
-* group.element[=].target[=].display = "DiTe Anatoxal N Erwachsene / Adultes"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #711-02
-* group.element[=].target[=].display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
-* group.element[=].target[=].equivalence = #equal
+* group.element[=].target.code = #690
+* group.element[=].target.display = "DiTe Anatoxal N Erwachsene / Adultes"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0963
 * group.element[=].display = "ANATOXAL DI TE PER"
 * group.element[=].target.code = #711
@@ -678,12 +679,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC0993
 * group.element[=].display = "TD ADSORBED"
-* group.element[=].target[0].code = #702
-* group.element[=].target[=].display = "Td-pur"
-* group.element[=].target[=].equivalence = #equal
-* group.element[=].target[+].code = #711-02
-* group.element[=].target[=].display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
-* group.element[=].target[=].equivalence = #equal
+* group.element[=].target.code = #702
+* group.element[=].target.display = "Td-pur"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1003
 * group.element[=].display = "TEDIVAX PRO ADULTO"
 * group.element[=].target.code = #711-02
@@ -700,7 +698,7 @@ Usage: #definition
 * group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Kinder unter 8 Jahren"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1017
-* group.element[=].display = "SPIKEVAX BIVALENT ORIGINAL/OMICRON BA.1 (50 µg/50 µg)/mL MULTIDOSE MODERNA"
+* group.element[=].display = "SPIKEVAX BIVALENT ORIGINAL/OMICRON BA.1 (50 µg/50 µg)/mL MODERNA"
 * group.element[=].target.code = #69009
 * group.element[=].target.display = "Spikevax Bivalent Original / Omicron"
 * group.element[=].target.equivalence = #equal
@@ -715,7 +713,7 @@ Usage: #definition
 * group.element[=].target.display = "Comirnaty® Original/Omicron BA.1 15/15 µg pro Dosis"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1022
-* group.element[=].display = "COMIRNATY 3 µg 6 MOIS-4 ANS BIONTECH-PFIZER"
+* group.element[=].display = "COMIRNATY 3 µg INFANTS AND CHILDREN BIONTECH-PFIZER"
 * group.element[=].target.code = #68710-03
 * group.element[=].target.display = "Comirnaty® 3 Mikrogramm/Dosis"
 * group.element[=].target.equivalence = #equal
@@ -727,12 +725,12 @@ Usage: #definition
 * group.element[+].code = #VAC1031
 * group.element[=].display = "SPIKEVAX 50 µg MONODOSE MODERNA"
 * group.element[=].target.code = #69010
-* group.element[=].target.display = "Spikevax, Fertigspritze"
+* group.element[=].target.display = "Spikevax"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1032
 * group.element[=].display = "SPIKEVAX BIVALENT ORIGINAL/OMICRON BA.1 (25 µg/25 µg) MODERNA"
 * group.element[=].target.code = #69123
-* group.element[=].target.display = "Spikevax Bivalent Original / Omicron 10 mg/ml, Fertigspritze"
+* group.element[=].target.display = "Spikevax Bivalent Original / Omicron 10 mg/ml"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1036
 * group.element[=].display = "SPIKEVAX BIVALENT ORIGINAL/OMICRON BA.4-5 25 µg/25 µg MODERNA"
@@ -740,7 +738,7 @@ Usage: #definition
 * group.element[=].target[=].display = "Spikevax Bivalent Original / Omicron BA.4-5"
 * group.element[=].target[=].equivalence = #equal
 * group.element[=].target[+].code = #69211
-* group.element[=].target[=].display = "Spikevax Bivalent Original / Omicron BA.4-5, Fertigspritze"
+* group.element[=].target[=].display = "Spikevax Bivalent Original / Omicron BA.4-5"
 * group.element[=].target[=].equivalence = #equal
 * group.element[+].code = #VAC1040
 * group.element[=].display = "AREXVY"
@@ -748,7 +746,7 @@ Usage: #definition
 * group.element[=].target.display = "AREXVY"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1045
-* group.element[=].display = "INFANRIX-IPV/HIB"
+* group.element[=].display = "INFANRIX-IPV/Hib"
 * group.element[=].target.code = #619
 * group.element[=].target.display = "Infanrix DTPa-IPV+Hib"
 * group.element[=].target.equivalence = #equal
@@ -768,12 +766,12 @@ Usage: #definition
 * group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1051
-* group.element[=].display = "PFIZER COMIRNATY-30 XBB.1.5"
+* group.element[=].display = "COMIRNATY OMICRON XBB.1.5 30 µg"
 * group.element[=].target.code = #69488
 * group.element[=].target.display = "Comirnaty Omicron XBB.1.5 (30 Mikrogramm)/Dosis"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1053
-* group.element[=].display = "PFIZER COMIRNATY-3 XBB.1.5"
+* group.element[=].display = "COMIRNATY OMICRON XBB.1.5 3 µg"
 * group.element[=].target.code = #69815
 * group.element[=].target.display = "Comirnaty Omicron XBB.1.5, 0.042 mg"
 * group.element[=].target.equivalence = #equal
@@ -783,7 +781,7 @@ Usage: #definition
 * group.element[=].target.display = "Engerix-B 10"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1058
-* group.element[=].display = "SPIKEVAX XBB.1.5 0,1 mg/mL dose 50 µg MODERNA"
+* group.element[=].display = "SPIKEVAX XBB.1.5 0.1 mg/mL dose 50 µg MODERNA"
 * group.element[=].target[0].code = #69465
 * group.element[=].target[=].display = "Spikevax XBB.1.5 0.10 mg/ml"
 * group.element[=].target[=].equivalence = #equal
@@ -803,15 +801,15 @@ Usage: #definition
 * group.element[+].code = #VAC1258
 * group.element[=].display = "COMIRNATY JN.1 30 µg"
 * group.element[=].target.code = #69912-01
-* group.element[=].target.display = "Comirnaty JN.1 30 μg"
+* group.element[=].target.display = "Comirnaty JN.1 30 µg"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1259
-* group.element[=].display = "COMIRNATY JN.1 10 µg"
+* group.element[=].display = "COMIRNATY JN.1 10 µg CHILDREN (5-11 YEARS)"
 * group.element[=].target.code = #69912-02
-* group.element[=].target.display = "Comirnaty JN.1 10 μg"
+* group.element[=].target.display = "Comirnaty JN.1 10 µg"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1260
-* group.element[=].display = "COMIRNATY JN.1 3 µg"
+* group.element[=].display = "COMIRNATY JN.1 3 µg CHILDREN (6 MONTHS-4 YEARS)"
 * group.element[=].target.code = #69913
 * group.element[=].target.display = "Comirnaty JN.1 0.042 mg"
 * group.element[=].target.equivalence = #equal
@@ -824,6 +822,11 @@ Usage: #definition
 * group.element[=].display = "CLODIVAC"
 * group.element[=].target.code = #711-02
 * group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
+* group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC1267
+* group.element[=].display = "VIMKUNYA"
+* group.element[=].target.code = #70490
+* group.element[=].target.display = "Vimkunya"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1270
 * group.element[=].display = "SPIKEVAX JN.1 0,1 mg/mL dose 50 µg"
@@ -865,6 +868,16 @@ Usage: #definition
 * group.element[=].target.code = #58506
 * group.element[=].target.display = "Measles vaccine live"
 * group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC1331
+* group.element[=].display = "CELLDEMIC"
+* group.element[=].target.code = #69948
+* group.element[=].target.display = "Celldemic"
+* group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC1335
+* group.element[=].display = "INCELLIPAN"
+* group.element[=].target.code = #69941
+* group.element[=].target.display = "Incellipan"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1347
 * group.element[=].display = "EFLUELDA"
 * group.element[=].target.code = #69863-01
@@ -891,12 +904,17 @@ Usage: #definition
 * group.element[=].target.display = "Comirnaty LP.8.1 30 Mikrogramm"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1468
-* group.element[=].display = "COMIRNATY LP.8.1 10 µg 5-11 ans"
+* group.element[=].display = "COMIRNATY LP.8.1 10 µg"
 * group.element[=].target.code = #70400
 * group.element[=].target.display = "Comirnaty LP.8.1 10 μg"
 * group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC1469
+* group.element[=].display = "mNEXSPIKE"
+* group.element[=].target.code = #70272
+* group.element[=].target.display = "mNEXSPIKE 0.05 mg/mL"
+* group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1477
-* group.element[=].display = "ENCEPUR N ENFANT"
+* group.element[=].display = "ENCEPUR N CHILDREN"
 * group.element[=].target.code = #628
 * group.element[=].target.display = "Encepur N Kinder / Enfants"
 * group.element[=].target.equivalence = #equal
@@ -906,17 +924,17 @@ Usage: #definition
 * group.element[=].target.display = "Encepur N"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1484
-* group.element[=].display = "HEPRECOMB ENFANT"
+* group.element[=].display = "HEPRECOMB CHILDREN"
 * group.element[=].target.code = #642
 * group.element[=].target.display = "Heprecomb Kinder"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1485
-* group.element[=].display = "GEN H-B-VAX 5"
+* group.element[=].display = "GEN H-B-Vax 5"
 * group.element[=].target.code = #610
 * group.element[=].target.display = "Gen H-B-Vax 5"
 * group.element[=].target.equivalence = #equal
 * group.element[+].code = #VAC1486
-* group.element[=].display = "GEN H-B-VAX 10"
+* group.element[=].display = "GEN H-B-Vax 10"
 * group.element[=].target.code = #528
 * group.element[=].target.display = "Gen H-B-Vax 10"
 * group.element[=].target.equivalence = #equal
@@ -940,8 +958,8 @@ Usage: #definition
 * group.element[=].target.code = #686
 * group.element[=].target.display = "Td-Virelon"
 * group.element[=].target.equivalence = #equal
-* group.element[+].code = #VAC1500
-* group.element[=].display = "SPIKEVAX LP.8.1 50 µg"
+* group.element[+].code = #VAC1501
+* group.element[=].display = "SPIKEVAX LP.8.1 25 µg"
 * group.element[=].target.code = #70205
 * group.element[=].target.display = "Spikevax LP.8.1"
 * group.element[=].target.equivalence = #equal
@@ -950,13 +968,23 @@ Usage: #definition
 * group.element[=].target.code = #711-02
 * group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
 * group.element[=].target.equivalence = #equal
-* group.element[+].code = #VAC1267
-* group.element[=].display = "VIMKUNYA"
-* group.element[=].target.code = #70490
-* group.element[=].target.display = "Vimkunya"
+* group.element[+].code = #VAC1511
+* group.element[=].display = "BUTANTAN DT"
+* group.element[=].target.code = #711-01
+* group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Kinder unter 8 Jahren"
 * group.element[=].target.equivalence = #equal
-* group.element[+].code = #VAC0926
-* group.element[=].display = "FLUCELVAX"
-* group.element[=].target.code = #70144
-* group.element[=].target.display = "Flucelvax"
+* group.element[+].code = #VAC1512
+* group.element[=].display = "BUTANTAN DT ADULT"
+* group.element[=].target.code = #711-02
+* group.element[=].target.display = "Diphtherie- und Tetanus-Adsorbatimpfstoff für Erwachsene und Kinder ab 7 Jahren"
+* group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC1520
+* group.element[=].display = "COMIRNATY XFG 30 µg"
+* group.element[=].target.code = #70893
+* group.element[=].target.display = "Comirnaty XFG (30 Mikrogramm)"
+* group.element[=].target.equivalence = #equal
+* group.element[+].code = #VAC1530
+* group.element[=].display = "SPIKEVAX XFG 50 µg"
+* group.element[=].target.code = #70847
+* group.element[=].target.display = "Spikevax XFG (50 Microgramm)"
 * group.element[=].target.equivalence = #equal
