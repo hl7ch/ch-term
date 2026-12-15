@@ -15,6 +15,7 @@ All significant changes to this FHIR implementation guide are documented on this
 * [#204](https://github.com/hl7ch/ch-term/issues/204): Duplicate titles for CodeSystem and ValueSet pairs
 * [#207](https://github.com/hl7ch/ch-term/issues/207): Fix snomedct to SM mapping issue with Celldemic #69948
 * [#212](https://github.com/hl7ch/ch-term/issues/212): Update NUVA Mappings 2026
+* [#216](https://github.com/hl7ch/ch-term/issues/216): Update to ART-DECOR ch-epr- release 202506.3-stable: DocumentEntry.formatCode and ch-ehealth-codesystem-format add urn:che:epr:ch-etoc:2025 (CH eTOC document)
 
 ### v3.4.0 (2026-06-10)
 * [#167](https://github.com/hl7ch/ch-term/issues/167): Remove designations from CH-VACD ValueSets 
