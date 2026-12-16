@@ -7,6 +7,6 @@
     "author": "http://hl7.ch",
     "base":  "ch.fhir.ig.template",
     "dependencies": {
-      "ch.fhir.ig.template": "current"
+      "ch.fhir.ig.template": "0.7.0"
     }
   }

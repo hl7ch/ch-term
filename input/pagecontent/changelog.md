@@ -1,7 +1,7 @@
 
 All significant changes to this FHIR implementation guide are documented on this page.  
 
-### v3.5.0 (2026-12-15)
+### v3.5.0 (2026-12-16)
 * [#146](https://github.com/hl7ch/ch-term/issues/146): Invalid code in the formatCode, update ihe.formatcode.fhir#1.6.0 and hl7.terminology.r4#7.5.0
 * [#176](https://github.com/hl7ch/ch-term/issues/176): Update Swissmedic June-December 2026
 * [#179](https://github.com/hl7ch/ch-term/issues/179): Missing Vaxigrip
